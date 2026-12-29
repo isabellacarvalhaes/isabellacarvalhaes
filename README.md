@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Isabella 👋
 
-<!--
-**isabellacarvalhaes/isabellacarvalhaes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Incoming **Control and Automation Engineering** student (AI focus) at the
+State University of Maringá (UEM), Brazil — starting March 2027, first cohort.
 
-Here are some ideas to get you started:
+I'm interested in **AI, robotics and software applied to physical systems**:
+sensors, machines and robots that perceive, decide and act.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently
+- 🔭 Building my foundation in Python and mathematics
+- 🌱 Preparing my first project: an intelligent sensor monitor that
+  detects anomalies in simulated motor data
+- 🎯 Long-term goal: AI/software work in an international or remote setting
+
+### Learning
+Python · Mathematics · English
